@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>AI Resume Builder - Smart Resume Analyzer</title>
+
+    <link rel="stylesheet" href="../static/dashboard.css">
+
+    <style>
+        .builder-container {
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        .builder-card {
+            background: rgba(18, 26, 70, 0.96);
+            border: 1px solid #3e4da0;
+            border-radius: 22px;
+            padding: 35px;
+            margin-top: 25px;
+        }
+
+        .builder-card h2 {
+            color: #20d9ff;
+            margin-bottom: 25px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            color: #dce2ff;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 13px;
+            border-radius: 10px;
+            border: 1px solid #3e4da0;
+            background: #080f35;
+            color: white;
+            font-size: 15px;
+            outline: none;
+        }
+
+        .form-group textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        .generate-btn {
+            width: 100%;
+            padding: 15px;
+            border: none;
+            border-radius: 11px;
+            background: linear-gradient(90deg, #963cff, #218cff);
+            color: white;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .generate-btn:hover {
+            opacity: 0.9;
+        }
+
+        .note {
+            color: #aeb8e8;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+    </style>
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            📄 Smart Resume <span>Analyzer</span>
+        </div>
+
+        <nav>
+
+            <a href="/dashboard">
+                🏠 Dashboard
+            </a>
+
+            <a href="/analyzer">
+                📄 Resume Analyzer
+            </a>
+
+            <a href="/analyzer">
+                📊 Resume Score
+            </a>
+
+            <a href="#">
+                🎯 Job Match
+            </a>
+
+            <a href="/builder" class="active">
+                ✨ AI Resume Builder
+            </a>
+
+        </nav>
+
+        <div class="logout">
+            <a href="/login">🚪 Logout</a>
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <div class="topbar">
+
+            <div>
+                <h1>✨ AI Resume Builder</h1>
+
+                <p>
+                    Create a professional resume with AI assistance.
+                </p>
+            </div>
+
+            <div class="profile">
+                👤
+            </div>
+
+        </div>
+
+
+        <div class="builder-container">
+
+            <div class="builder-card">
+
+                <h2>📝 Enter Your Details</h2>
+
+                <p class="note">
+                    Fill in your information below. Gemini AI will use
+                    these details to create a professional resume.
+                </p>
+
+
+                <form action="/generate_resume" method="POST">
+
+
+                    <!-- Personal Information -->
+                    <div class="form-group">
+
+                        <label>Full Name</label>
+
+                        <input
+                            type="text"
+                            name="name"
+                            placeholder="Enter your full name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>Email</label>
+
+                        <input
+                            type="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label>Phone Number</label>
+
+                        <input
+                            type="text"
+                            name="phone"
+                            placeholder="Enter your phone number"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Education -->
+                    <div class="form-group">
+
+                        <label>Education</label>
+
+                        <textarea
+                            name="education"
+                            placeholder="Example: Diploma in Computer Engineering, Bachelor's Degree..."
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <!-- Skills -->
+                    <div class="form-group">
+
+                        <label>Skills</label>
+
+                        <textarea
+                            name="skills"
+                            placeholder="Example: Python, Java, HTML, CSS, SQL..."
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <!-- Projects -->
+                    <div class="form-group">
+
+                        <label>Projects</label>
+
+                        <textarea
+                            name="projects"
+                            placeholder="Describe your projects"
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <!-- Experience -->
+                    <div class="form-group">
+
+                        <label>Experience</label>
+
+                        <textarea
+                            name="experience"
+                            placeholder="Enter your work experience. If fresher, write Fresher."
+                        ></textarea>
+
+                    </div>
+
+
+                    <!-- Certifications -->
+                    <div class="form-group">
+
+                        <label>Certifications</label>
+
+                        <textarea
+                            name="certifications"
+                            placeholder="Example: Python Certification, Java Certification..."
+                        ></textarea>
+
+                    </div>
+
+
+                    <!-- Career Objective -->
+                    <div class="form-group">
+
+                        <label>Career Objective</label>
+
+                        <textarea
+                            name="objective"
+                            placeholder="Enter your career objective"
+                        ></textarea>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="generate-btn"
+                    >
+                        🤖 Generate Professional Resume
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login - Smart Resume Analyzer</title>
+
+    <link rel="stylesheet" href="../static/login.css">
+</head>
+
+<body>
+
+    <div class="auth-container">
+
+        <!-- LEFT SIDE -->
+        <div class="left-section">
+
+            <div class="logo">
+                📄 Smart Resume <span>Analyzer</span>
+            </div>
+
+            <div class="left-content">
+
+                <h1>
+                    Analyze.<br>
+                    <span>Improve.</span><br>
+                    <strong>Succeed.</strong>
+                </h1>
+
+                <p class="tagline">
+                    AI-Powered Insights to<br>
+                    Boost Your Career
+                </p>
+
+                <div class="feature">
+                    <div class="feature-icon">🚀</div>
+                    <div>
+                        <h3>Smart Analysis</h3>
+                        <p>Get AI-powered feedback and improve your resume.</p>
+                    </div>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">📊</div>
+                    <div>
+                        <h3>Score & Match</h3>
+                        <p>Match your skills with job descriptions.</p>
+                    </div>
+                </div>
+
+                <div class="feature">
+                    <div class="feature-icon">✨</div>
+                    <div>
+                        <h3>AI Resume Builder</h3>
+                        <p>Build a professional resume with AI.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT SIDE -->
+        <div class="login-card">
+
+            <div class="login-content">
+
+                <h2>Welcome Back!</h2>
+
+                <p class="subtitle">
+                    Login to continue to your account
+                </p>
+
+
+                <!-- LOGIN FORM -->
+                <form action="/login" method="POST">
+
+                    <!-- Email -->
+                    <label>Email</label>
+
+                    <div class="input-box">
+                        <span>✉️</span>
+
+                        <input
+                            type="email"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+
+                    <!-- Password -->
+                    <label>Password</label>
+
+                    <div class="input-box">
+
+                        <span>🔒</span>
+
+                        <input
+                            type="password"
+                            id="password"
+                            name="password"
+                            placeholder="Enter your password"
+                            required
+                        >
+
+                        <span
+                            class="eye"
+                            onclick="togglePassword()"
+                        >👁️</span>
+
+                    </div>
+
+
+                    <!-- Login Button -->
+                    <button
+                        type="submit"
+                        class="login-btn"
+                    >
+                        Login <span>→</span>
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- PASSWORD SHOW / HIDE -->
+    <script>
+
+        function togglePassword() {
+
+            const password =
+                document.getElementById("password");
+
+            if (password.type === "password") {
+
+                password.type = "text";
+
+            } else {
+
+                password.type = "password";
+
+            }
+        }
+
+    </script>
+
+</body>
+</html>

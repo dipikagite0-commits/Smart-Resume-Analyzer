@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Resume Analyzer</title>
+
+    <link rel="stylesheet" href="../static/analyzer.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>📄 Resume Analyzer</h1>
+        <p>Upload your resume and get AI-powered insights</p>
+    </div>
+
+    <div class="upload-card">
+
+        <div class="upload-icon">
+            📤
+        </div>
+
+        <h2>Upload Your Resume</h2>
+
+        <p>
+            Upload your resume in PDF format to analyze your
+            skills, experience and career profile.
+        </p>
+
+        <form action="/analyze" method="POST" enctype="multipart/form-data">
+
+            <!-- Resume Upload -->
+            <input
+                type="file"
+                name="resume"
+                accept=".pdf"
+                required
+            >
+
+            <!-- Job Role Selection -->
+            <div class="job-role">
+                <label for="job_role">
+                    🎯 Select the Job Role
+                </label>
+
+                <select name="job_role" id="job_role" required>
+                    <option value="" disabled selected>
+                        -- Select a Job Role --
+                    </option>
+
+                    <option value="Python Developer">
+                        Python Developer
+                    </option>
+
+                    <option value="Java Developer">
+                        Java Developer
+                    </option>
+
+                    <option value="Web Developer">
+                        Web Developer
+                    </option>
+
+                    <option value="Data Analyst">
+                        Data Analyst
+                    </option>
+
+                    <option value="Software Developer">
+                        Software Developer
+                    </option>
+
+                    <option value="ML Engineer">
+                        ML Engineer
+                    </option>
+
+                    <option value="Full Stack Developer">
+                        Full Stack Developer
+                    </option>
+                </select>
+            </div>
+
+            <!-- Analyze Button -->
+            <button type="submit">
+                Analyze Resume →
+            </button>
+
+        </form>
+
+        <p class="note">
+            Supported format: PDF
+        </p>
+
+    </div>
+
+    <a href="/dashboard" class="back">
+        ← Back to Dashboard
+    </a>
+
+</div>
+
+</body>
+</html>

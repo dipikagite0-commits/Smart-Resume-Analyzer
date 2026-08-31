@@ -1,0 +1,10 @@
+
+# Python packages required to run Smart Resume Analyzer (Flask + ML + Gemini AI)
+
+Flask
+gunicorn
+joblib
+scikit-learn
+numpy
+PyPDF2
+google-genai

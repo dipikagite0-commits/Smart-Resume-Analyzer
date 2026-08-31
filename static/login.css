@@ -1,0 +1,350 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #090b2b, #17104a, #071d45);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+/* Main Container */
+.auth-container {
+    width: 100%;
+    max-width: 1250px;
+    min-height: 700px;
+    display: grid;
+    grid-template-columns: 45% 55%;
+    background: rgba(10, 15, 45, 0.88);
+    border: 1px solid rgba(130, 80, 255, 0.45);
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 25px 80px rgba(0, 0, 0, 0.45);
+}
+
+/* Left Section */
+.left-section {
+    padding: 55px;
+    background:
+        radial-gradient(circle at 20% 80%, rgba(142, 48, 255, 0.35), transparent 35%),
+        linear-gradient(145deg, #0b0d32, #10184a);
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #18d9ff;
+}
+
+.left-content {
+    margin-top: 75px;
+}
+
+.left-content h1 {
+    font-size: 58px;
+    line-height: 1.08;
+    margin-bottom: 25px;
+}
+
+.left-content h1 span {
+    color: #20dfff;
+}
+
+.left-content h1 strong {
+    color: #9b4dff;
+}
+
+.tagline {
+    font-size: 20px;
+    line-height: 1.6;
+    color: #c9d0e8;
+    margin-bottom: 45px;
+}
+
+/* Features */
+.feature {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin: 25px 0;
+}
+
+.feature-icon {
+    width: 58px;
+    height: 58px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 27px;
+    background: linear-gradient(135deg, #3421a5, #6629d8);
+    box-shadow: 0 8px 25px rgba(92, 48, 220, 0.3);
+}
+
+.feature h3 {
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.feature p {
+    color: #aeb7d0;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* Login Card */
+.login-card {
+    padding: 45px 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(20, 28, 55, 0.8);
+}
+
+.login-content {
+    width: 100%;
+    max-width: 600px;
+}
+
+/* Tabs */
+.auth-tabs {
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 1px solid #3b4565;
+    margin-bottom: 45px;
+}
+
+.auth-tabs button {
+    background: none;
+    border: none;
+    color: #aeb7d0;
+    font-size: 19px;
+    padding: 16px 50px;
+    cursor: pointer;
+}
+
+.auth-tabs button.active {
+    color: #a94dff;
+    border-bottom: 3px solid #8f45ff;
+}
+
+/* Heading */
+.login-content h2 {
+    text-align: center;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #aeb7d0;
+    margin-bottom: 40px;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin: 20px 0 9px;
+    font-size: 15px;
+}
+
+/* Input */
+.input-box {
+    height: 60px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 18px;
+    border: 1px solid #39466b;
+    border-radius: 13px;
+    background: rgba(10, 17, 40, 0.7);
+}
+
+.input-box:focus-within {
+    border-color: #20dfff;
+    box-shadow: 0 0 15px rgba(32, 223, 255, 0.12);
+}
+
+.input-box input {
+    flex: 1;
+    background: none;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 16px;
+}
+
+.input-box input::placeholder {
+    color: #7f8aa8;
+}
+
+/* Forgot Password */
+.forgot {
+    text-align: right;
+    margin: 15px 0 25px;
+    color: #a85cff;
+    cursor: pointer;
+}
+
+/* Login Button */
+.login-btn {
+    width: 100%;
+    height: 60px;
+    border: none;
+    border-radius: 13px;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    background: linear-gradient(90deg, #9744ff, #267cf5);
+    box-shadow: 0 10px 30px rgba(94, 70, 255, 0.3);
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 35px rgba(94, 70, 255, 0.45);
+}
+
+.login-btn span {
+    margin-left: 10px;
+}
+
+/* Divider */
+.divider {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 32px 0 22px;
+    color: #8d96af;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    height: 1px;
+    flex: 1;
+    background: #36415e;
+}
+
+/* Social */
+.social-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-buttons button {
+    width: 95px;
+    height: 52px;
+    border: 1px solid #39466b;
+    border-radius: 12px;
+    background: #121a38;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.social-buttons button:hover {
+    border-color: #20dfff;
+}
+
+/* Sign Up */
+.signup-text {
+    text-align: center;
+    color: #aeb7d0;
+    margin-top: 30px;
+}
+
+.signup-text span {
+    color: #a954ff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+
+    .auth-container {
+        grid-template-columns: 1fr;
+    }
+
+    .left-section {
+        display: none;
+    }
+
+    .login-card {
+        padding: 40px 25px;
+    }
+    .eye {
+    cursor: pointer;
+    user-select: none;
+    font-size: 18px;
+}
+
+.social-buttons button {
+.social-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-buttons button {
+    width: 70px;
+    height: 55px;
+    border: 1px solid #39466b;
+    border-radius: 14px;
+    background: #111936;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.social-buttons button:hover {
+    border-color: #20dfff;
+    box-shadow: 0 0 18px rgba(32, 223, 255, 0.25);
+    transform: translateY(-3px);
+}
+
+.guest-btn {
+    width: 100%;
+    height: 58px;
+    border: 1px solid #7650ff;
+    border-radius: 14px;
+    background: rgba(40, 30, 90, 0.5);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.guest-btn small {
+    margin-left: 12px;
+    padding: 5px 12px;
+    border-radius: 20px;
+    background: #713cff;
+    color: white;
+}   
+.login-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.login-title span {
+    color: #a855f7;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+}
